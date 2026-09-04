@@ -1,21 +1,21 @@
 name : Executar Testes Automaticos
 
 on :
-    push:
-        branches: ["main"]
+  push:
+    branches: ["main"]
 
 jobs:
- testes-na-nuvem:
+  testes-na-nuvem:
     runs-on: ubuntu-latest
 
     steps:
       - name: 1. Baixar o codigo do projeto
-        uses: action/chackout@v4
+        uses: actions/checkout@v4
               
-      - name: 2. Preparar o node.js na nuvem do GitHub
+      - name: 2. Preparar o Node.js na nuvem do GitHub
         uses: actions/setup-node@v4
         with:
-           node-version: 20
+          node-version: 20
 
       - name: 3. Rodar os testes automatizados
         run: node --test
