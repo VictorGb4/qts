@@ -1,6 +1,6 @@
-name : Executar Testes Automaticos
+name: Executar Testes Automaticos
 
-on :
+on:
   push:
     branches: ["main"]
 

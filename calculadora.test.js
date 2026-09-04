@@ -17,6 +17,6 @@ test("Deve calcular desconto de 10% corretamente", () => {
 
 test("Deve lançar erro para desconto negativo", () => {
     assert.throws(() => {
-        calcularDesconto(100, -5);
-    }, new error("Percentual inválido"));
+      calcularDesconto(100, -5);
+    }, new Error("Percentual inválido"));
 });
